@@ -1,2 +1,2 @@
-# indian_airlines_ticket_prices
-UCI Summer Session 2 Math 10 Final Project - airline ticket pricing predictions and impacts
+# Airline ticket pricing in India - MATH 10 Final project
+Using [this Kaggle dataset](https://www.kaggle.com/datasets/rohitgrewal/airlines-flights-data), I created linear regression and logisitic regression models to identify key factors that impact ticket pricing and destinations.
